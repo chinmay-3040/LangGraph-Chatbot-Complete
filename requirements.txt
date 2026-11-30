@@ -106,7 +106,6 @@ pyasn1_modules==0.4.2
 pycparser==3.12
 pydantic==2.10.4
 pydantic-settings==2.16.1
-pydantic_core==2.27.2
 pydeck==0.9.3
 Pygments==2.21.0
 Pympler==1.1
