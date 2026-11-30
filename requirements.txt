@@ -104,8 +104,8 @@ pyarrow==26.0.0
 pyasn1==0.6.4
 pyasn1_modules==0.4.2
 pycparser==3.12
-pydantic==2.10.4
-pydantic-settings==2.16.1
+pydantic>=2.10.4,<3.0
+pydantic-settings>=2.0,<3.0
 pydeck==0.9.3
 Pygments==2.21.0
 Pympler==1.1
@@ -114,8 +114,7 @@ python-dateutil==3.0.0
 python-dotenv==1.2.2
 python-multipart==0.0.32
 pytz==2026.5
-pywin32==312
-PyYAML==6.0.3
+pywin32==312; sys_platform == "win32"PyYAML==6.0.3
 pyzmq==27.2.0
 qdrant-client==1.15.1
 referencing==0.37.0
